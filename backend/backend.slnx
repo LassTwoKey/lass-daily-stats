@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Api/Api.csproj" Id="44671c64-8a4d-41b7-9ce6-3b812b9fc9d0" />
+  <Project Path="Bot/Bot.csproj" Id="426bbdee-9ae9-49e1-9376-ddcf3e7f0044" />
+  <Project Path="Shared/Shared.csproj" Id="dbc3d1f4-a766-48d5-996a-e5b4b4aef72b" />
+</Solution>
